@@ -51,7 +51,7 @@ export function NavBar() {
                 <a
                     className="text-(--skyblue) min-w-12 my-3 text-base max-[480px]:text-[15px] duration-100 transition hover:scale-[1.1] hover:font-medium "
                     // href="/files/NangAyeMyintMoThinn.pdf"
-                    href="/files/NAMMT_CV.pdf"
+                    href="/files/NAMMT_CV_2.pdf"
                     download="Nang_Aye_Myint_Mo_Thinn_CV.pdf"
                 >Download CV</a>
 
